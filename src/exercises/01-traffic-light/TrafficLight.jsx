@@ -8,7 +8,7 @@ function TrafficLight() {
         <main className="traffic-app">
             <h1>TRAFFIC LIGHT</h1>
 
-            <div className="tarffic-light">
+            <div className="traffic-light">
                 <div className="light red active"></div>
                 <div className="light yellow"></div>
                 <div className="light green"></div>
